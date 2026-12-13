@@ -19,7 +19,7 @@ For the purposes of this analysis, I will focus on analysing 3 contexts:
     2. It is quick to open and close.
     3. They are secure closures.
 2. The zipper needs to be robust enough to accommodate an expanding stomach after dinner, but it needs to be flat enough to stay hidden underneath fabric.
-3. There are a couple of options instead of zippes for jeans:
+3. There are a couple of options instead of zippers for jeans:
     1. Button fly: very stylish (often the buttons are on the outside and visible)
         1. Buttons (the types used in button fly) are extremely robust and probably fail less often than zippers.
         2. Buttons are extremely slow to open and close (imagine a toilet emergency).
