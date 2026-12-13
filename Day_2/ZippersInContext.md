@@ -56,7 +56,7 @@ For the purposes of this analysis, I will focus on analysing 3 contexts:
     2. It gives also a very sterile feeling.
     3. When used in place of a mouth, it gives a feeling of not being able to express yourself.
 2. Forces - In order for the zipper to have the "scary" effect, it should:
-    1. Look like a serious zippper: metal (not plastic)
+    1. Look like a serious zipper: metal (not plastic)
     2. All parts should interlock, there should be no gaps
     3. It should look like it is one with the mask - there should be no material gap between the teeth and the mask itself.
 3. Other options that are equally scarry:
