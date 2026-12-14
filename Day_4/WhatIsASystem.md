@@ -14,7 +14,7 @@ The following are the reflection questions:
 ### Ackoff's Key Characteristics
 Systems have the followimg:
 * interdependent parts
-    * that cannot standalone and provide the essential propereies
+    * that cannot standalone and provide the essential properties
     * if you change a part, it will have an effects on the other parts
 * essential properties
 
